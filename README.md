@@ -71,29 +71,36 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "company_page": {
-    "vanity_name": "string",
-    "official_company_name": "string",
-    "website": "string",
-    "industry": "string",
-    "headquarters_address": "string",
-    "founded_year": 0,
-    "company_type": "string",
-    "company_size_bracket": "string",
-    "exact_employee_count_on_linkedin": 0,
-    "follower_count": 0,
-    "employee_headcount_growth_rate_pct": 0.0,
+    "vanity_name": "hubspot",
+    "official_company_name": "HubSpot",
+    "website": "https://hubspot.com",
+    "industry": "Software Development",
+    "headquarters_address": "Cambridge, Massachusetts",
+    "founded_year": 2006,
+    "company_type": "Public Company",
+    "company_size_bracket": "5,001-10,000 employees",
+    "exact_employee_count_on_linkedin": 15036,
+    "follower_count": 1799554,
+    "employee_headcount_growth_rate_pct": "",
     "specialties": [
-      "string"
+      "inbound marketing",
+      "marketing",
+      "internet marketing",
+      "online marketing",
+      "web marketing"
     ],
     "affiliated_pages": [
-      "string"
+      "HubSpot For Startups",
+      "HubSpot for Developers",
+      "CX Spotlight",
+      "HubSpot Help",
+      "Inbound.org Career Center"
     ],
-    "slogan": "string",
-    "description": "string",
-    "logo_url": "https://example.com/...",
-    "url": "https://example.com/..."
+    "slogan": "The agentic customer platform to scale your business.",
+    "description": "HubSpot is a leading agentic customer platform that provides software and support to help businesses grow better. Our platform includes marketing, sales, service, and website management products that start free and scale to meet our customers’ needs at any stage of growth. Today, thousands of customers around the world use our powerful and easy-to-use tools and integrations to attract, engage…",
+    "logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQF8H-SLmMDZlA/company-logo_200_200/company-logo_200_200/0/1646683330132/hubspot_logo?e=2147483647&v=beta&t=pXw0UYR09FB2Ui4cZJFBH0fusw61I3sH1lgXU8YU5Rg",
+    "url": "https://www.linkedin.com/company/hubspot"
   },
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -139,27 +146,26 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "job_board_posting": {
-    "job_id": "1234567890",
-    "job_title": "string",
-    "company_name": "string",
-    "company_url": "https://example.com/...",
-    "workplace_type": "string",
-    "job_location": "string",
-    "posted_date": "2026-01-01T12:00:00Z",
-    "applicant_count": 0,
-    "seniority_level": "string",
-    "employment_type": "string",
-    "job_function": "string",
-    "industries": "string",
+    "job_id": "4472384142",
+    "job_title": "",
+    "company_name": "Scribe",
+    "company_url": "https://www.linkedin.com/company/scribehow",
+    "workplace_type": "",
+    "job_location": "San Francisco, CA",
+    "posted_date": "1 week ago",
+    "applicant_count": 200,
+    "seniority_level": "Not Applicable",
+    "employment_type": "Full-time",
+    "job_function": "",
+    "industries": "Software Development",
     "compensation_range": {
       "currency": "USD",
-      "base_salary_min": 0,
-      "base_salary_max": 0
+      "base_salary_min": 140000,
+      "base_salary_max": 165000
     },
-    "job_description_text": "string",
-    "url": "https://example.com/..."
+    "job_description_text": "About Scribe\n\nScribe is where exceptional people come to do the best work of their careers. More than 94% of the Fortune 500 use Scribe to own their specialized intelligence: the unique way their teams work, decide, and get things done. Our Specialized Intelligence platform automatically captures how work happens and turns it into a living asset for people and AI agents.\n\nWe're growing fast…",
+    "url": "https://www.linkedin.com/jobs/view/4472384142"
   },
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -205,40 +211,34 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "feed_and_articles": {
-    "headline": "string",
-    "post_text": "string",
-    "author_profile": "string",
-    "author_profile_url": "https://example.com/...",
-    "timestamp": "2026-01-01T12:00:00Z",
+    "headline": "Leadership Tomorrow Develops Sector-Savvy Leaders for Regional Challenges",
+    "post_text": "Housing affordability, climate resilience, public safety: our region's toughest challenges need leaders who can work across sectors. Since 1982, Leadership Tomorrow has developed those leaders, with a network of more than 4,000 people. We close the series with one of our own.\n\nMicrosoft's Nykeesha spent four and a half months working full time on our 2017 Giving Campaign and now serves on the…",
+    "author_profile": "microsoft",
+    "author_profile_url": "https://www.linkedin.com/in/jorailaurenceo",
+    "timestamp": "",
     "reaction_breakdown": {
-      "likes": 0,
-      "loves": 0,
-      "insightful": 0,
-      "curious": 0
+      "likes": 187,
+      "loves": "",
+      "insightful": "",
+      "curious": ""
     },
-    "comment_count": 0,
-    "share_count": 0,
+    "comment_count": 30,
+    "share_count": "",
     "comment_thread": [
       {
-        "author": "string",
-        "text": "string",
-        "replies": [
-          {}
-        ]
+        "author": "Jorai Laurenceo",
+        "text": "The leaders a city really needs usually learn the job somewhere other than their day job.\n⠀\nMicrosoft letting someone spend months on a giving campaign full time is how that starts.",
+        "replies": []
+      },
+      {
+        "author": "Abdul Ali T P",
+        "text": "As a founder who works with startup communities, I believe strong ecosystems are built by people who give their time before they get anything back. Programs like Leadership Tomorrow turn that mindset into lasting impact. Inspiring example of cross-sector leadership.",
+        "replies": []
       }
     ],
-    "poll": {
-      "question": "string",
-      "vote_distributions": [
-        {
-          "option": "string",
-          "votes": 0
-        }
-      ]
-    },
-    "url": "https://example.com/..."
+    "poll": "",
+    "url": "https://www.linkedin.com/posts/microsoft_housing-affordability-climate-resilience-activity-7533220808010174464--_aR"
   },
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -283,135 +283,109 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "url": "https://example.com/...",
   "personal_profile": {
-    "public_identifier": "string",
-    "urn": "string",
-    "full_name": "string",
-    "headline": "string",
-    "current_location": "string",
-    "industry": "string",
-    "summary": "string",
-    "profile_picture_url": "https://example.com/...",
-    "background_banner_url": "https://example.com/...",
+    "public_identifier": "reidhoffman",
+    "urn": "",
+    "full_name": "Reid Hoffman",
+    "headline": "My current priority is investing in and building with AI to benefit humanity.",
+    "current_location": "United States",
+    "industry": "",
+    "summary": "My current priority is investing in and building with AI to benefit humanity. Recently…",
+    "profile_picture_url": "https://media.licdn.com/dms/image/v2/D5603AQHW7wKzPb3DAg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1718216204174?e=2147483647&v=beta&t=_CCpDriOmxYQ2dvuyVwU7D63RyTduLzslIJTP75N9eQ",
+    "background_banner_url": "https://media.licdn.com/dms/image/v2/D4D16AQFCaHSy0bruvQ/profile-displaybackgroundimage-shrink_200_800/B4DZ_Y6OsjI4AQ-/0/1786050571455?e=2147483647&v=beta&t=eZj9g3rJdy_KaNXM_P2JBZCr0XYNAssMpqNESiEmIrU",
     "contact_details": {
-      "public_email": "user@example.com",
-      "phone_numbers": [
-        "string"
-      ],
+      "public_email": "",
+      "phone_numbers": [],
       "websites": [
-        "string"
+        "https://www.superagency.ai/"
       ],
       "website_entries": [
         {
-          "label": "string",
-          "url": "https://example.com/..."
+          "label": "Other",
+          "url": "https://www.superagency.ai/"
         }
       ],
-      "twitter_handle": "string",
-      "linkedin_profile_url": "https://example.com/...",
-      "address": "string",
-      "birthday": "string",
-      "instant_messengers": [
-        {
-          "handle": "string",
-          "provider": "string"
-        }
-      ]
+      "twitter_handle": "",
+      "linkedin_profile_url": "https://www.linkedin.com/in/reidhoffman",
+      "address": "United States, US",
+      "birthday": "",
+      "instant_messengers": []
     },
-    "follower_count": 0,
-    "connection_count": 0,
-    "connection_degree": "string"
+    "follower_count": 2807765,
+    "connection_count": 500,
+    "connection_degree": ""
   },
   "career_timeline": {
     "work_experience": [
       {
-        "job_title": "string",
-        "company_name": "string",
-        "company_url": "https://example.com/...",
-        "start_date": "2026-01-01T12:00:00Z",
-        "end_date": "2026-01-01T12:00:00Z",
-        "duration": "string",
-        "location": "string",
-        "description_bullets": [
-          "string"
-        ]
+        "job_title": "",
+        "company_name": "Inflectionai",
+        "company_url": "https://www.linkedin.com/company/inflectionai",
+        "start_date": "",
+        "end_date": "",
+        "duration": "",
+        "location": "Palo Alto, California, United States",
+        "description_bullets": []
+      },
+      {
+        "job_title": "",
+        "company_name": "Greylock Partners",
+        "company_url": "https://www.linkedin.com/company/greylockpartners",
+        "start_date": "",
+        "end_date": "",
+        "duration": "",
+        "location": "Seattle, Washington, United States",
+        "description_bullets": []
       }
     ],
     "education": [
       {
-        "school_name": "string",
-        "degree": "string",
-        "field_of_study": "string",
-        "start_year": 0,
-        "end_year": 0,
-        "grade": "string",
-        "activities": "string"
+        "school_name": "Università degli Studi di Perugia",
+        "degree": "",
+        "field_of_study": "",
+        "start_year": 2024,
+        "end_year": 2024,
+        "grade": "",
+        "activities": ""
       }
     ]
   },
   "skills_and_endorsements": {
-    "skills": [
-      {
-        "skill_name": "string",
-        "endorsement_count": 0
-      }
-    ],
-    "certifications": [
-      {
-        "name": "string",
-        "credential_id": "1234567890",
-        "issued_date": "2026-01-01T12:00:00Z",
-        "issuing_authority": "string"
-      }
-    ],
-    "licenses": [
-      {}
-    ],
-    "volunteer_experience": [
-      {
-        "role": "string",
-        "organization": "string",
-        "duration": "string"
-      }
-    ],
-    "languages": [
-      "string"
-    ],
-    "projects": [
-      {
-        "name": "string",
-        "start_date": "2026-01-01T12:00:00Z",
-        "end_date": "2026-01-01T12:00:00Z",
-        "description": "string"
-      }
-    ],
-    "organizations": [
-      {
-        "name": "string",
-        "role": "string"
-      }
-    ],
-    "services": [
-      "string"
-    ],
+    "skills": [],
+    "certifications": [],
+    "licenses": [],
+    "volunteer_experience": [],
+    "languages": [],
+    "projects": [],
+    "organizations": [],
+    "services": [],
     "recommendations": [
       {
-        "author": "string",
-        "text": "string"
+        "author": "Mike Maples, Jr",
+        "text": "One of the finest people I’ve ever known in business or any field. An exemplar of Silicon Valley at its best. Many know Reid for his success and talent, but he is an equally great person. A rare example of someone who can engage in a discussion and set his ego and self-interest completely aside. Many would like to think they can do this as well, but Reid is as good as I have seen when it comes to…"
+      },
+      {
+        "author": "Mike Maples, Jr",
+        "text": "In spite of his achievements and respect in the tech industry, Reid was one of the first people who spent time with me when I moved to Silicon Valley. As a former enterprise software entrepreneur, I learned a ton from him about what it takes to succeed in the consumer side of things. Since that time I have come to learn that he is an even better person than businessman....he is one of the few…"
       }
     ],
     "published_articles": [
-      "string"
+      "The AI Night Shift",
+      "Going deep on China",
+      "Humanity, society, industry.",
+      "Invention isn't the only bottleneck",
+      "What can we do if the economy grows?"
     ],
-    "patents": [
-      "string"
-    ],
+    "patents": [],
     "honors_awards": [
-      "string"
+      "Sigillum Magnum",
+      "Member, Academy of Arts and Sciences",
+      "Marshall Medal",
+      "CBE",
+      "Global Benefactor"
     ]
   },
-  "error": "string",
+  "url": "https://www.linkedin.com/in/reidhoffman",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
