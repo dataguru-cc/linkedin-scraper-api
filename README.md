@@ -47,7 +47,7 @@ Scrape a LinkedIn company page for name, website, industry, headquarters, size, 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/linkedin/company`
 - Price: $0.0022 per successful request ($2.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/linkedin-company/
 - Documentation: https://dataguru.cc/documentation/linkedin-company/
 
@@ -120,7 +120,7 @@ Scrape a LinkedIn job posting for title, company, location, workplace type, seni
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/linkedin/job`
 - Price: $0.0022 per successful request ($2.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/linkedin-job/
 - Documentation: https://dataguru.cc/documentation/linkedin-job/
 
@@ -185,7 +185,7 @@ Scrape a public LinkedIn post or Pulse article for text, author, timestamp and r
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/linkedin/post`
 - Price: $0.0022 per successful request ($2.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/linkedin-post/
 - Documentation: https://dataguru.cc/documentation/linkedin-post/
 
@@ -258,7 +258,7 @@ Scrape a public LinkedIn profile for identity, about text, experience, education
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/linkedin/profile`
 - Price: $0.0025 per successful request ($2.50 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/linkedin-profile/
 - Documentation: https://dataguru.cc/documentation/linkedin-profile/
 
